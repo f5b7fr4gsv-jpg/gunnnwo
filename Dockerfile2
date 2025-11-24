@@ -1,0 +1,14 @@
+$ docker run gunnnwo/yolo https://upload.wikimedia.org/wikipedia/commons/3/3b/SBB_Re_450_097_ZKB_Nachtnetz.jpg
+ Unable to find image 'gunnnwo/yolo:latest' locally
+ latest: Pulling from gunnnwo/yolo
+ …
+ Loading weights from yolov3.weights...Done!
+ input.jpg: Predicted in 7.633619 seconds.
+ train: 100%
+ $ docker run gunnnwo/yolo https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG
+ …
+ Loading weights from yolov3.weights...Done!
+ input.jpg: Predicted in 7.909820 seconds.
+ diningtable: 94%
+ spoon: 98%
+ cup: 99%
